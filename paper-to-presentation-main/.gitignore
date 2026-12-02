@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.paperwise_data/
+backend/.venv/
+backend/chroma_db/
+chroma_db/
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+
+
